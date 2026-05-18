@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio 1 — Login</title>
+  <link rel="stylesheet" href="desafio_1.css">
+</head>
+<body>
+
+  <!--
+    DESAFIO 1 — FORMULÁRIO DE LOGIN
+    Sua tarefa: criar o arquivo desafio-1-login.css aplicando:
+      - margin para centralizar o formulário e separar os campos
+      - padding interno nos inputs e no botão (mínimo 12px)
+      - border visível no botão e em :hover
+      - box-sizing: border-box no seletor universal *
+    NÃO altere o HTML. Apenas o CSS.
+  -->
+
+  <main class="tela">
+    <form class="form-login">
+      <h1>Entrar</h1>
+      <p class="subtitulo">Acesse sua conta para continuar</p>
+
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com">
+      </div>
+
+      <div class="campo">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="••••••••">
+      </div>
+
+      <button type="submit" class="btn-entrar">Entrar</button>
+
+      <p class="rodape">Esqueceu sua senha?</p>
+    </form>
+  </main>
+
+</body>
+</html>

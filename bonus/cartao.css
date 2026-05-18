@@ -1,0 +1,109 @@
+/*
+  CARTÃO DE VISITA — Box Model
+  ----------------------------
+  Aplique APENAS margin, padding, border e box-sizing.
+  Sem flex. Sem grid. Confie no Box Model.
+*/
+
+* {
+  box-sizing: border-box;
+  /* inclui padding e border no tamanho total */
+
+  margin: 0;
+  /* remove margens padrão */
+
+  padding: 0;
+  /* remove paddings padrão */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e8e8e8;
+
+  padding: 40px;
+  /* espaço entre o cartão e as bordas da tela */
+}
+
+/* === O CARTÃO === */
+.cartao {
+  width: 320px;
+  /* largura fixa do cartão */
+
+  margin: 50px auto;
+  /* centraliza o cartão horizontalmente */
+
+  padding: 25px;
+  /* espaço interno */
+
+  border: 4px double #444;
+  /* borda decorativa dupla */
+
+  background: white;
+  /* fundo branco */
+
+  color: #222;
+  /* cor do texto */
+}
+
+.cartao:hover {
+  border: 6px solid #000;
+  /* borda fica mais grossa */
+
+  padding: 23px;
+  /* reduz um pouco o padding para equilibrar */
+}
+
+/* === NOME === */
+.nome {
+  margin-bottom: 10px;
+  /* distância entre nome e cargo */
+}
+
+/* === CARGO === */
+.cargo {
+  margin-bottom: 20px;
+  /* espaço antes do separador */
+
+  padding-left: 10px;
+  /* afasta o texto da borda */
+
+  border-left: 4px solid #888;
+  /* detalhe lateral */
+
+  color: #666;
+  /* cor mais clara */
+}
+
+/* === SEPARADOR === */
+.separador {
+  margin: 20px 0;
+  /* espaço acima e abaixo */
+
+  border: 0;
+  /* remove borda padrão do hr */
+
+  border-top: 2px dashed #999;
+  /* cria linha tracejada */
+}
+
+/* === LISTA DE CONTATOS === */
+.contatos {
+  list-style: none;
+
+  padding: 10px;
+  /* espaço interno da lista */
+
+  border: 1px solid #bbb;
+  /* contorno da lista */
+}
+
+.contatos li {
+  margin-bottom: 12px;
+  /* separa os contatos */
+
+  padding: 6px;
+  /* espaço interno dos itens */
+
+  border-bottom: 1px solid #ddd;
+  /* linha separadora */
+}
